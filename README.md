@@ -69,9 +69,10 @@ Text analysis does not require downloading the optional vision model. The image 
 
 ## Evaluation
 
-From the `ecoroute_ai/` directory:
+From the `ecoroute_ai/` directory, install the test runner if needed and run the checks:
 
 ```bash
+pip install pytest
 python -m pytest -q
 python evaluate.py
 ```
